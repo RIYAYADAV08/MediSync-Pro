@@ -4,26 +4,26 @@ A **Spring Boot REST API** based backend application designed to efficiently man
 
 ---
 
-## 📌 Project Overview
+# 📌 Project Overview
 
-**MediSync Pro** is a backend Hospital Management System developed using **Spring Boot**. It helps manage hospital workflows by providing secure REST APIs for departments, doctors, patients, appointments, medical records, and prescriptions.
+MediSync Pro is a backend Hospital Management System developed using **Spring Boot**. It helps manage hospital workflows by providing secure REST APIs for departments, doctors, patients, appointments, medical records, and prescriptions.
 
-The application follows a **Layered Architecture (Controller → Service → Repository → Database)**, making the code clean, scalable, and easy to maintain.
+The application follows a **Layered Architecture (Controller → Service → Repository → Database)** making the code clean, scalable, and easy to maintain.
 
 ---
 
-## 🖼️ Application Preview
+# 🖼️ Application Preview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/MediSyncPro.png" width="700" alt="MediSync Pro">
+    <img src="./MediSyncPro.png" width="700" alt="MediSync Pro">
 </p>
 
 ---
 
-## 🗂️ ER Diagram
+# 🗂️ ER Diagram
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/ER-Diagram.png" width="900" alt="ER Diagram">
+    <img src="./Untitled.png" width="900" alt="ER Diagram">
 </p>
 
 ---
@@ -74,14 +74,14 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 
 # 🏗️ Project Architecture
 
-```
+```text
                 Client (Postman)
 
                        │
 
                        ▼
 
-                REST Controllers
+               REST Controllers
 
                        │
 
@@ -109,7 +109,7 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 ## Department APIs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/RIYAYAVAD08/MediSync-Pro/main/images/DepartmentRecord.png">
+    <img src="./DepatmentRecord.png" width="900">
 </p>
 
 ---
@@ -117,7 +117,7 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 ## Doctor APIs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/DoctorRecord.png">
+    <img src="./DoctorRecord.png" width="900">
 </p>
 
 ---
@@ -125,7 +125,7 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 ## Patient APIs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/PatientRecord.png">
+    <img src="./PatientRecord.png" width="900">
 </p>
 
 ---
@@ -133,7 +133,7 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 ## Appointment APIs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/AppointmentRecord.png">
+    <img src="./AppointmentRecord.png" width="900">
 </p>
 
 ---
@@ -141,7 +141,7 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 ## Medical Record APIs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/MedicalRecord.png">
+    <img src="./MedicalRecord.png" width="900">
 </p>
 
 ---
@@ -149,7 +149,7 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 ## Prescription APIs
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/RIYAYADAV08/MediSync-Pro/main/images/PrescriptionRecord.png">
+    <img src="./PrescriptionRecord.png" width="900">
 </p>
 
 ---
@@ -169,15 +169,14 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 
 # 📖 Key Concepts Used
 
-- Java
 - Spring Boot
 - Spring Data JPA
 - Hibernate ORM
-- Layered Architecture
 - RESTful APIs
 - CRUD Operations
 - Bean Validation
 - Exception Handling
+- Layered Architecture
 - JPA Entity Relationships
 - MySQL Integration
 
@@ -185,15 +184,13 @@ The application follows a **Layered Architecture (Controller → Service → Rep
 
 # ⚙️ Getting Started
 
-## 1️⃣ Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/RIYAYADAV08/MediSync-Pro.git
 ```
 
----
-
-## 3️⃣ Configure MySQL
+## Configure MySQL
 
 Update your `application.properties` file.
 
@@ -204,13 +201,10 @@ spring.datasource.password=your_password
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
-
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
 ```
 
----
-
-## 4️⃣ Run the Application
+## Run the Application
 
 ```bash
 mvn spring-boot:run
@@ -222,23 +216,22 @@ The application will start at:
 http://localhost:8080
 ```
 
-
 ---
 
 # 📄 License
 
-This project is developed for learning, portfolio, and educational purposes.
+This project is developed for learning and portfolio purposes.
 
 ---
 
 # 👩‍💻 Author
 
-## Riya Yadav
+**Riya Yadav**
 
 **Java Full Stack Developer**
 
-- **GitHub:** https://github.com/RIYAYADAV08
-- **LinkedIn:** https://www.linkedin.com/in/riyayadav0803
+- GitHub: https://github.com/RIYAYADAV08
+- LinkedIn: https://www.linkedin.com/in/riyayadav0803
 
 ---
 
